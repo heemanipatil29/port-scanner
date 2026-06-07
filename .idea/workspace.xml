@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b135b59f-3e71-4850-adf3-f4ca4896ecf3" name="Changes" comment="initial message" />
+    <list default="true" id="b135b59f-3e71-4850-adf3-f4ca4896ecf3" name="Changes" comment="port scanner project uploded" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -161,11 +161,20 @@
       <option name="project" value="LOCAL" />
       <updated>1780850769787</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="port scanner project uploded">
+      <option name="closed" value="true" />
+      <created>1780851198379</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1780851198379</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="initial message" />
-    <option name="LAST_COMMIT_MESSAGE" value="initial message" />
+    <MESSAGE value="port scanner project uploded" />
+    <option name="LAST_COMMIT_MESSAGE" value="port scanner project uploded" />
   </component>
 </project>
